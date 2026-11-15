@@ -1,0 +1,5 @@
+*.vmdk
+*.vdi
+*.ova
+*.iso
+*.zip
